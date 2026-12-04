@@ -7,6 +7,8 @@ readonly TOOLS=(
   harnx
   luchta
   luchta-tsc-worker
+  nats
+  nats-server
   rclone
   tsgolint
 )

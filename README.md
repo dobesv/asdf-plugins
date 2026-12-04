@@ -11,6 +11,8 @@ this same repo.
 | `harnx` | <https://github.com/dobesv/harnx/releases> |
 | `luchta` | <https://github.com/dobesv/luchta/releases> |
 | `luchta-tsc-worker` | <https://github.com/dobesv/typescript-go/releases> |
+| `nats` | <https://github.com/nats-io/natscli/releases> |
+| `nats-server` | <https://github.com/nats-io/nats-server/releases> |
 | `rclone` | <https://github.com/rclone/rclone/releases> |
 | `tsgolint` | <https://github.com/robinnagpal-newsela/oxlint-tsgolint/releases> |
 
@@ -27,6 +29,8 @@ Or add a single tool:
 ```bash
 asdf plugin add harnx             https://github.com/dobesv/asdf-plugins.git
 asdf plugin add luchta            https://github.com/dobesv/asdf-plugins.git
+asdf plugin add nats              https://github.com/dobesv/asdf-plugins.git
+asdf plugin add nats-server       https://github.com/dobesv/asdf-plugins.git
 asdf plugin add rclone            https://github.com/dobesv/asdf-plugins.git
 asdf plugin add tsgolint          https://github.com/dobesv/asdf-plugins.git
 ```

@@ -12,6 +12,8 @@ declare -A VERSION_CMD=(
   [harnx]="--version"
   [luchta]="--help"
   [luchta-tsc-worker]="--version"
+  [nats]="--version"
+  [nats-server]="--version"
   [rclone]="--version"
   [tsgolint]="--help"
 )

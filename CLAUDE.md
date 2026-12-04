@@ -47,3 +47,15 @@ shellcheck bin/* lib/utils.bash lib/tools/*.bash install-all.sh test-all.sh
 ./install-all.sh   # requires asdf
 ./test-all.sh      # installs latest of each tool and runs its version command
 ```
+
+`install-all.sh` adds plugins from the published GitHub URL, so it can't test
+an unpushed branch, and it changes your real asdf setup. To test a branch, use
+a throwaway asdf data dir and add the plugin from the local checkout (`git
+clone` of a local path checks out whatever branch is current there).
+`test-all.sh` skips tools that aren't added:
+
+```bash
+export ASDF_DATA_DIR="$(mktemp -d)" PATH="$ASDF_DATA_DIR/shims:$PATH"
+asdf plugin add <name> "$PWD"
+./test-all.sh
+```
